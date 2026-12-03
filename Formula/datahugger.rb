@@ -5,21 +5,21 @@ class Datahugger < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.10/datahugger-aarch64-apple-darwin.tar.xz"
-      sha256 "ffe5cbf96e5109ac4531fbe7a641d3915d4b121b4e081e9a0f6f12119520f88f"
+      sha256 "5e1677249c942b09c68f5dc78bf56cabffbd7a867acd0f7f00d6c1d3d244c15c"
     end
     if Hardware::CPU.intel?
       url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.10/datahugger-x86_64-apple-darwin.tar.xz"
-      sha256 "99c2cafc7398e74ddca7858a493a94094442365a19ea3b1e24ef8892afbfe5b1"
+      sha256 "b2fa729652f2af88473a2093f46ca67a7700c3a77a4c0e0451d270b17b3668f6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.10/datahugger-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ce670554630a7bf2ff0ea6b845f1d2f07795f96ed8893ee260c286e3ffe6d543"
+      sha256 "901d068fee30bb9938d73ce480da895be09b6487fa85fe7e17440d0217e74a35"
     end
     if Hardware::CPU.intel?
       url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.10/datahugger-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b711fb5702da46f2b8f5d2bd65abe5606f4fec2f8863db547811337b31f037cb"
+      sha256 "1a1a5940eb5dda858ff0f3222a7da89721a7812fa6c99411701c471071b72f2f"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
