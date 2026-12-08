@@ -1,25 +1,25 @@
 class Datahugger < Formula
   desc "Tool for fetching data and metadata from DOI or URL."
   homepage "https://github.com/EOSC-Data-Commons/datahugger-ng"
-  version "0.6.10"
+  version "0.6.11"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.10/datahugger-aarch64-apple-darwin.tar.xz"
-      sha256 "5e1677249c942b09c68f5dc78bf56cabffbd7a867acd0f7f00d6c1d3d244c15c"
+      url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.11/datahugger-aarch64-apple-darwin.tar.xz"
+      sha256 "aa9e15af5ca54244517d4a0d6b481645427bf14aa9a382ac5a6012513e3a293c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.10/datahugger-x86_64-apple-darwin.tar.xz"
-      sha256 "b2fa729652f2af88473a2093f46ca67a7700c3a77a4c0e0451d270b17b3668f6"
+      url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.11/datahugger-x86_64-apple-darwin.tar.xz"
+      sha256 "70aea7dffce71465eb6fcc80ce8a28690c5eb75c13370f89d3caebd7a3485d0a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.10/datahugger-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "901d068fee30bb9938d73ce480da895be09b6487fa85fe7e17440d0217e74a35"
+      url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.11/datahugger-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9c38d267e5898b13ff07148b99702531112abfdd4ebca58f9b928aea13d1ddc3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.10/datahugger-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1a1a5940eb5dda858ff0f3222a7da89721a7812fa6c99411701c471071b72f2f"
+      url "https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.11/datahugger-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "87c619fe24a5fe481b3f6730a41aaf8ac77ae536dd79c9c0b408a69413a6c35e"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
